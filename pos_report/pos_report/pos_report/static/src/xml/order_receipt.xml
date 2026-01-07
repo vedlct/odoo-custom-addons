@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates id="template" xml:space="preserve">
+    <!-- Minimal, non-breaking receipt extension -->
+    <t t-name="point_of_sale.OrderReceipt"
+       t-inherit="point_of_sale.OrderReceipt"
+       t-inherit-mode="extension">
+
+        <!-- Show invoice serial (from pos_invoice_serial) under the centered header block -->
+        <xpath expr="//div[contains(@class, 'pos-receipt-center-align')]" position="inside">
+            <t t-if="props.data.custom_invoice_serial or props.data.invoice_serial">
+                <div class="pos-receipt-order-data invoice-serial">
+                    Invoice Serial:
+                    <span t-esc="props.data.custom_invoice_serial or props.data.invoice_serial"/>
+                </div>
+            </t>
+        </xpath>
+
+    </t>
+</templates>

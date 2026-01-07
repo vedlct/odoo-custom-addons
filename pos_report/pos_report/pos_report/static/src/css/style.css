@@ -1,0 +1,6 @@
+/* Minimal styles; keep safe defaults */
+.invoice-serial {
+    text-align: center;
+    font-size: 12px;
+    margin-top: 4px;
+}

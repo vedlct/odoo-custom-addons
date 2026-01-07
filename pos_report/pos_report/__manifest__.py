@@ -1,0 +1,20 @@
+{
+    'name': 'POS Receipt',
+    'version': '18.0.1.0.0',
+    'category': 'Point of Sale',
+    'summary': 'Customize POS receipts.',
+    'description': """
+    """,
+    'author': 'Global XS Technologies Solution',
+    'depends': ['base', 'point_of_sale'],
+    'assets': {
+        'point_of_sale._assets_pos': [
+            'pos_report/static/src/**/*',
+        ],
+    },
+    'license': 'AGPL-3',
+    'sequence': 1,
+    'installable': True,
+    'application': False,
+    'auto_install': False,
+}
